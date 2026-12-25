@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>马亭亭马亭亭_马亭亭品牌介绍_马亭亭生活方式</title>
+<meta name="description" content="马亭亭品牌官方站点，介绍马亭亭的品牌故事、产品系列、生活方式主张、常见问题与最新动态，为关注马亭亭的用户提供可信赖的指引。">
+<meta name="keywords" content="马亭亭,马亭亭品牌,马亭亭生活方式">
+<link rel="canonical" href="https://www.matingting.example/">
+<meta property="og:title" content="马亭亭马亭亭_马亭亭品牌介绍_马亭亭生活方式">
+<meta property="og:description" content="马亭亭品牌官方站点，介绍马亭亭的品牌故事、产品系列、生活方式主张、常见问题与最新动态。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2a5c8f;
+  --brand-deep:#173a5e;
+  --brand-soft:#e8f0f8;
+  --accent:#e08a2c;
+  --accent-soft:#fdf1e2;
+  --ink:#1c2b3a;
+  --muted:#5a6b7d;
+  --line:#d9e2ec;
+  --bg:#f5f8fb;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,58,94,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{
+  font-size:clamp(1.15rem,1rem + .8vw,1.5rem);
+  font-weight:800;letter-spacing:.06em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--brand-deep);
+  font-weight:600;font-size:.95rem;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);text-decoration:none;}
+.site-nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#173a5e 0%,#2a5c8f 55%,#3c7ab5 100%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.9rem,1.2rem + 2.6vw,3rem);
+  line-height:1.25;margin:0 0 1rem;letter-spacing:.02em;
+}
+.hero .pill{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:.25rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.09em;margin-bottom:1rem;
+}
+.hero p{color:#dce8f5;margin:0 0 1.6rem;max-width:36rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+  font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#20140a;box-shadow:0 8px 20px rgba(224,138,44,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,138,44,.45);text-decoration:none;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 24px 50px rgba(10,25,45,.4);
+}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.22);
+  margin-top:1.6rem;
+}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffd9a8;line-height:1.2;}
+.hero-stats span{font-size:.85rem;color:#c6d7e8;}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:46rem;margin-bottom:1.9rem;}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.18em;
+  text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.45rem,1.05rem + 1.3vw,2.05rem);margin:.35rem 0 .7rem;color:var(--brand-deep);
+}
+.section-head p{color:var(--muted);margin:0;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 8px rgba(23,58,94,.05);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2e6;}
+
+/* Story grid */
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.story-grid .card h3{margin:.2rem 0 .6rem;font-size:1.08rem;color:var(--brand-deep);}
+.story-grid .card p{margin:0;color:var(--muted);font-size:.95rem;}
+.story-num{
+  font-size:.8rem;font-weight:800;color:var(--brand);background:var(--brand-soft);
+  width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;margin-bottom:.9rem;
+}
+
+/* Products */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--brand-deep);
+  padding:.42rem 1rem;border-radius:999px;font-weight:600;font-size:.9rem;cursor:pointer;
+  transition:background .2s ease,color .2s ease,border-color .2s ease;
+}
+.chip:hover{border-color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-wrap{position:relative;margin-left:auto;}
+.search-wrap input{
+  width:min(260px,70vw);padding:.5rem .9rem .5rem 2.1rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.9rem;color:var(--ink);background:var(--white);
+}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:1rem;
+}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.product-card{overflow:hidden;padding:0;display:flex;flex-direction:column;}
+.product-card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft);}
+.product-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.product-card:hover .thumb img{transform:scale(1.06);}
+.product-body{padding:1.2rem 1.3rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.product-body h3{margin:0;font-size:1.05rem;color:var(--brand-deep);}
+.product-body p{margin:0;color:var(--muted);font-size:.92rem;flex:1;}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);padding:.14rem .6rem;border-radius:999px;
+}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.4rem;}
+.act{
+  border:1px solid var(--line);background:var(--white);color:var(--muted);
+  border-radius:999px;padding:.34rem .8rem;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .2s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#a95c08;}
+.act.saved{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-note{
+  display:none;grid-column:1/-1;text-align:center;color:var(--muted);
+  padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);
+}
+
+/* Lifestyle split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split h2{margin-top:0;}
+.split p{color:var(--muted);}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink);}
+.checklist li::before{
+  content:"✓";flex:none;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;
+  font-size:.8rem;font-weight:800;margin-top:.18rem;
+}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.news-card h3{margin:.6rem 0 .5rem;font-size:1.05rem;color:var(--brand-deep);}
+.news-card p{margin:0;color:var(--muted);font-size:.92rem;}
+.news-date{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.05em;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.85rem;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-item h3{margin:0;}
+.faq-btn{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.3rem;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-btn .sign{color:var(--brand);font-size:1.25rem;transition:transform .25s ease;flex:none;}
+.faq-item.open .faq-btn .sign{transform:rotate(45deg);}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-panel p{margin:0;padding:0 1.3rem 1.15rem;color:var(--muted);font-size:.94rem;}
+
+/* Contact */
+.contact-card{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.contact-card h2{margin:0 0 .8rem;font-size:clamp(1.4rem,1rem + 1.3vw,2rem);}
+.contact-card p{color:#d3e2f2;margin:0;}
+.contact-info{display:grid;gap:.7rem;font-size:.95rem;}
+.contact-info span{color:#f0c58a;display:block;font-size:.8rem;letter-spacing:.08em;}
+
+/* Footer */
+.site-footer{background:#102538;color:#a9bccf;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:.95rem;letter-spacing:.06em;}
+.site-footer a{color:#a9bccf;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.83rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+
+/* Toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(10,25,45,.4);opacity:0;pointer-events:none;
+  transition:opacity .3s ease,transform .3s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(23,58,94,.35);opacity:0;pointer-events:none;
+  transition:opacity .3s ease,transform .3s ease;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .story-grid,.product-grid,.news-grid{grid-template-columns:repeat(2,1fr);}
+  .hero-inner{grid-template-columns:1fr;gap:2rem;}
+  .hero-figure{order:-1;max-width:520px;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .contact-card{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:420px;}
+  .site-nav ul{flex-direction:column;padding:.6rem 4vw 1rem;}
+  .site-nav a{border-radius:10px;padding:.65rem .9rem;}
+  .story-grid,.product-grid,.news-grid{grid-template-columns:1fr;}
+  .search-wrap{margin-left:0;width:100%;}
+  .search-wrap input{width:100%;}
+  .hero-stats{gap:1.1rem;}
+  .hero-stats strong{font-size:1.25rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-bar">
+    <a class="logo" href="#top" aria-label="马亭亭首页">
+      <span class="logo-mark" aria-hidden="true">马</span>马亭亭
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#products">精选系列</a></li>
+        <li><a href="#lifestyle">生活方式</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与到店</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="pill">马亭亭 · 官方品牌站</span>
+        <h1>马亭亭，把日常用品做成可以长期陪伴的选择</h1>
+        <p>马亭亭以“耐用、克制、好上手”为宗旨，围绕城市生活的真实场景打磨每一件产品。我们相信，好的设计不急于表达，而是在每天使用时被慢慢发现。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览马亭亭系列</a>
+          <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12年</strong><span>持续打磨产品</span></div>
+          <div><strong>38款</strong><span>在售常青型号</span></div>
+          <div><strong>96%</strong><span>用户复购意愿</span></div>
+          <div><strong>24城</strong><span>线下体验网点</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" width="900" height="640" alt="马亭亭产品在自然光桌面上的日常使用场景" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Brand Story</span>
+        <h2>马亭亭的十二年：从一个细节开始</h2>
+        <p>2014年，马亭亭在一间不足三十平米的工作室里成立。最初只做一件事：把一件常用的器物，反复修改到顺手为止。这份执着延续至今，也构成了马亭亭全部产品的底色。</p>
+      </div>
+      <div class="story-grid">
+        <article class="card">
+          <div class="story-num" aria-hidden="true">01</div>
+          <h3>以使用经验为先</h3>
+          <p>马亭亭的每一款产品在立项前都会进入真实家庭与办公场景试用至少两个月。手感、重量、清洁难度，都在被反复验证后才会进入设计阶段。</p>
+        </article>
+        <article class="card">
+          <div class="story-num" aria-hidden="true">02</div>
+          <h3>材料要为时间负责</h3>
+          <p>马亭亭优先选用可维修、可替换的成熟材料与结构，减少一次性消耗。我们在意的不只是开箱那一刻的观感，更是三年之后它还在不在你的桌上。</p>
+        </article>
+        <article class="card">
+          <div class="story-num" aria-hidden="true">03</div>
+          <h3>把复杂留给自己</h3>
+          <p>马亭亭希望用户不需要说明书也能掌握使用方式。所有隐藏结构、装配顺序和成本取舍，都由团队内部消化，只把简单留给使用者。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Collections</span>
+        <h2>马亭亭精选系列：按场景挑选更省心</h2>
+        <p>下面六款是马亭亭当前最受关注的型号，覆盖桌面、通勤与居家三类高频场景。你可以用标签筛选或直接搜索型号名称，快速找到适合自己的那一款。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="产品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="desk">桌面办公</button>
+        <button class="chip" data-filter="commute">通勤出行</button>
+        <button class="chip" data-filter="home">居家日用</button>
+        <label class="search-wrap">
+          <span class="visually-hidden" hidden>搜索马亭亭产品</span>
+          <input type="search" id="productSearch" placeholder="搜索马亭亭型号，如 素简" aria-label="搜索马亭亭产品">
+        </label>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="card product-card" data-cat="desk" data-name="马亭亭 素简桌面收纳盒">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="马亭亭素简桌面收纳盒在办公桌上的摆放效果" loading="lazy"></div>
+          <div class="product-body">
+            <span class="tag">桌面办公</span>
+            <h3>马亭亭 素简桌面收纳盒</h3>
+            <p>三层分区、可拆洗内胆，把散落的线材与小物收进一个安静的方块里，桌面立刻清爽。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="128" aria-pressed="false">♥ 喜欢 <span class="num">128</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="commute" data-name="马亭亭 轻行通勤双肩包">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1491637639811-60e2756cc1c7?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="马亭亭轻行通勤双肩包在户外携带时的样子" loading="lazy"></div>
+          <div class="product-body">
+            <span class="tag">通勤出行</span>
+            <h3>马亭亭 轻行通勤双肩包</h3>
+            <p>整包不足七百克，独立电脑仓与雨伞侧袋，早晚高峰挤地铁也能保持体面与从容。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="214" aria-pressed="false">♥ 喜欢 <span class="num">214</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="home" data-name="马亭亭 暖白恒温杯">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="马亭亭暖白恒温杯盛放热饮的居家场景" loading="lazy"></div>
+          <div class="product-body">
+            <span class="tag">居家日用</span>
+            <h3>马亭亭 暖白恒温杯</h3>
+            <p>双层真空结构配合内壁细磨处理，六小时保温，杯口宽度刚好能单手清洗干净。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="176" aria-pressed="false">♥ 喜欢 <span class="num">176</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="desk" data-name="马亭亭 静光阅读台灯">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="马亭亭静光阅读台灯在夜间书桌上的照明效果" loading="lazy"></div>
+          <div class="product-body">
+            <span class="tag">桌面办公</span>
+            <h3>马亭亭 静光阅读台灯</h3>
+            <p>四档色温无级调节，显色指数高于95，长时间阅读时眼睛不容易感到干涩与压迫。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="143" aria-pressed="false">♥ 喜欢 <span class="num">143</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="commute" data-name="马亭亭 随行折叠伞">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516715094483-75da7dee9758?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="马亭亭随行折叠伞使用中的阴雨天街景" loading="lazy"></div>
+          <div class="product-body">
+            <span class="tag">通勤出行</span>
+            <h3>马亭亭 随行折叠伞</h3>
+            <p>八骨抗击风结构，收拢长度只有两支手机宽度，雨天、晴天都能一直待在包侧。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="98" aria-pressed="false">♥ 喜欢 <span class="num">98</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-cat="home" data-name="马亭亭 织纹棉麻家居毯">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="马亭亭织纹棉麻家居毯铺在沙发上的柔软质感" loading="lazy"></div>
+          <div class="product-body">
+            <span class="tag">居家日用</span>
+            <h3>马亭亭 织纹棉麻家居毯</h3>
+            <p>棉麻混纺透气不闷，洗过三次之后手感更软，适合沙发、飘窗与午后小睡三种用途。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="87" aria-pressed="false">♥ 喜欢 <span class="num">87</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-note" id="emptyNote">没有找到符合“马亭亭”当前筛选条件的产品，试试清空搜索或切换标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="lifestyle">
+    <div class="container split">
+      <figure class="split-figure">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="马亭亭倡导的简洁居家工作空间与耐用家具" loading="lazy">
+      </figure>
+      <div>
+        <div class="section-head" style="margin-bottom:1rem">
+          <span class="kicker">Lifestyle</span>
+          <h2>马亭亭主张的生活节奏</h2>
+        </div>
+        <p>马亭亭不追求密集更新，而是希望每一件进入生活的物件都能用得久一点。我们提倡少而精的收纳习惯、可持续的维修理念，以及在工作与休息之间留出缓冲。</p>
+        <p>过去一年，马亭亭走进超过二十四座城市的社区与办公场所，收集了三千余份使用反馈。这些意见直接影响了产品结构、包装方式与售后政策的调整方向。</p>
+        <ul class="checklist">
+          <li>旧件寄回后可折抵换新，减少闲置浪费</li>
+          <li>主要型号提供五年结构件维修支持</li>
+          <li>包装采用单色印刷与可降解填充物</li>
+          <li>线下体验网点可现场试用再决定</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Newsroom</span>
+        <h2>马亭亭近期动态</h2>
+        <p>关于马亭亭新品发布、门店计划与用户活动的近期信息，内容持续更新。</p>
+      </div>
+      <div class="news-grid">
+        <article class="card news-card">
+          <span class="news-date">2026.12.08</span>
+          <h3>马亭亭冬季收纳系列完成升级</h3>
+          <p>新一季马亭亭桌面收纳系列更换了可回收聚丙烯内胆，单件重量下降约一成，承重测试方案同步公开。</p>
+        </article>
+        <article class="card news-card">
+          <span class="news-date">2026.11.20</span>
+          <h3>马亭亭开放华东地区新增体验点</h3>
+          <p>马亭亭在杭州、苏州与宁波各新增一处小型体验空间，可现场试用通勤与居家系列，并支持旧件评估。</p>
+        </article>
+        <article class="card news-card">
+          <span class="news-date">2026.10.15</span>
+          <h3>马亭亭上线全系列延长保修查询</h3>
+          <p>用户可通过购买凭证核对马亭亭产品的保修状态，结构件更换周期与费用说明已在售后页面公开。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于马亭亭的常见问题</h2>
+        <p>这里整理了用户咨询频率较高的几个问题，点击即可展开查看说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">马亭亭产品的保修政策是怎样的？<span class="sign">＋</span></button></h3>
+          <div class="faq-panel"><p>马亭亭对主要结构件提供五年维修支持，电子类部件提供两年保修。购买后保留凭证即可在线查询状态，非人为损坏可申请免费更换对应零件。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">马亭亭支持旧产品回收吗？<span class="sign">＋</span></button></h3>
+          <div class="faq-panel"><p>支持。马亭亭在售型号均可参与旧件寄回计划，经检测后可获得换新折抵额度，无法继续使用的部件将进入材料回收流程。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">在哪里可以试用到马亭亭的产品？<span class="sign">＋</span></button></h3>
+          <div class="faq-panel"><p>马亭亭目前在二十余座城市设有体验点，覆盖社区空间与办公场景。建议先通过联系页面确认试样品类，避免到店后缺少目标型号。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">马亭亭产品的日常清洁要注意什么？<span class="sign">＋</span></button></h3>
+          <div class="faq-panel"><p>大部分马亭亭产品可用清水与中性清洁剂擦拭，避免长时间浸泡与强酸强碱。布艺类产品建议冷水手洗，自然阴干以维持织纹手感。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-card">
+        <div>
+          <h2>想更近一步了解马亭亭</h2>
+          <p>欢迎留言或前往线下体验点，告诉我们你在使用中遇到的问题。马亭亭团队通常在工作日内两个小时内回复。</p>
+          <div class="hero-actions" style="margin-top:1.4rem">
+            <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+            <a class="btn btn-ghost" href="#products">返回精选系列</a>
+          </div>
+        </div>
+        <div class="contact-info">
+          <div><span>服务热线</span>400-860-2026（工作日 9:00–18:00）</div>
+          <div><span>体验点预约</span>可预约到店试用与旧件评估</div>
+          <div><span>电子邮箱</span>hello@matingting.example</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>马亭亭</h4>
+        <p style="margin:0;font-size:.9rem">马亭亭专注耐用、克制的日常用品设计，覆盖桌面办公、通勤出行与居家日用三类场景，致力于减少无谓的更换与浪费。</p>
+      </div>
+      <div>
+        <h4>了解马亭亭</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#lifestyle">生活方式</a></li>
+          <li><a href="#news">最新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>产品与支持</h4>
+        <ul>
+          <li><a href="#products">精选系列</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系与到店</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注渠道</h4>
+        <ul>
+          <li>微信公众号：马亭亭</li>
+          <li>小红书：马亭亭官方</li>
+          <li>售后邮箱：service@matingting.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 马亭亭 保留所有权利</span>
+      <span>本页面为马亭亭品牌展示内容，产品信息以正式公示为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "@id":"https://www.matingting.example/#brand",
+      "name":"马亭亭",
+      "description":"马亭亭是专注耐用、克制、好上手的日常用品品牌，覆盖桌面办公、通勤出行与居家日用场景。",
+      "url":"https://www.matingting.example/",
+      "logo":"https://www.matingting.example/logo.png"
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.matingting.example/#website",
+      "url":"https://www.matingting.example/",
+      "name":"马亭亭",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.matingting.example/#brand"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 产品筛选与搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var searchInput=document.getElementById('productSearch');
+  var cards=document.querySelectorAll('#productGrid .product-card');
+  var emptyNote=document.getElementById('emptyNote');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var name=(card.getAttribute('data-name')||'').toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okQ=(q===''||name.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyNote.style.display=visible===0?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var count=parseInt(btn.getAttribute('data-count'),10)||0;
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      numEl.textContent=liked?(count+1):count;
+      showToast(liked?'已喜欢该款马亭亭产品':'已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入马亭亭收藏清单':'已从收藏清单移除');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq-item');
+      var panel=item.querySelector('.faq-panel');
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      panel.style.maxHeight=open?(panel.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var link=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('马亭亭页面链接已复制');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks=document.querySelectorAll('.site-nav a');
+  var sections=[];
+  navLinks.forEach(function(a){
+    var id=a.getAttribute('href').slice(1);
+    var el=document.getElementById(id);
+    if(el)sections.push({link:a,el:el});
+  });
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){a.classList.remove('active');});
+          var found=sections.filter(function(s){return s.el===entry.target;})[0];
+          if(found)found.link.classList.add('active');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s.el);});
+  }
+})();
+</script>
+</body>
+</html>
